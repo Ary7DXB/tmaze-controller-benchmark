@@ -1,0 +1,19 @@
+{
+  "seed": 2026,
+  "time_step_ms": 32,
+  "trial_seconds": 35.0,
+  "max_wheel_speed": 3.0,
+  "hidden_size": 6,
+  "population_size": 40,
+  "generations": 60,
+  "elite_count": 2,
+  "tournament_size": 3,
+  "crossover_probability": 0.8,
+  "mutation_probability": 0.12,
+  "mutation_sigma": 0.25,
+  "gene_bound": 4.0,
+  "training_repeats": 1,
+  "evaluation_repeats": 10,
+  "robustness_noise_std": 0.02,
+  "output_dir": "results/er"
+}

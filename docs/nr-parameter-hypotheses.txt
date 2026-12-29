@@ -1,0 +1,6 @@
+1. Raise firing threshold from 1.0 to 1.25, keeping other parameters fixed. Spikes should become harder to generate. 
+Cue-triggered recurrent activity may weaken or fail to persist, and motor activity may decrease. This could slow movement or impair correct cue-dependent turning.
+
+2. Shorten membrane time constant from 20 ms to 10 ms, keeping other parameters fixed. 
+Voltage decays faster without input but also approaches a sustained input faster. Under sustained suprathreshold current firing may increase; brief inputs may be integrated over a shorter interval. 
+Cue memory may become less stable, but recurrent excitation could instead sustain stronger activity. Turning and speed may change. Traces and navigation outcomes are needed to distinguish these possibilities.

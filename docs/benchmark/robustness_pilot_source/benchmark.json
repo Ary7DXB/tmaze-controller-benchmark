@@ -1,0 +1,21 @@
+{
+    "seed": 2036,
+    "time_step_ms": 32,
+    "trial_seconds": 35.0,
+    "max_wheel_speed": 3.0,
+    "controllers": [
+        "BBR",
+        "ER",
+        "NR"
+    ],
+    "mazes": [
+        "A",
+        "B"
+    ],
+    "pilot_repeats": 1,
+    "er_model": "results/er/seed2026_20261119_001534_30bfe9/best_model.json",
+    "conditions": {
+        "baseline": 0.0,
+        "sensor_noise": 0.02
+    }
+}

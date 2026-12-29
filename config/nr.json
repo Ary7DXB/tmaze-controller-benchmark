@@ -1,0 +1,17 @@
+{
+  "seed": 2026,
+  "time_step_ms": 32,
+  "trial_seconds": 35.0,
+  "max_wheel_speed": 3.0,
+  "evaluation_repeats": 10,
+  "robustness_noise_std": 0.02,
+  "parameters": {
+    "threshold": 1.0,
+    "tau_m": 0.02,
+    "memory_gain": 4.0,
+    "sensor_gain": 1.0,
+    "motor_gain": 1.0,
+    "front_gain": 12.0,
+    "side_gain": 2.5
+  }
+}

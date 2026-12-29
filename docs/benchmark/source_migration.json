@@ -1,0 +1,72 @@
+{
+  "purpose": "Historical run hashes remain the digests captured at experiment time. Paths are mapped to the portfolio layout. The original source bundle passed its validator before migration. Current hashes describe the renamed and documented copy, not a new simulation run.",
+  "run_id": "20261205_140448_9d68ee",
+  "original_validation": "Source integrity, trial coverage, and all 120 telemetry checks passed before migration.",
+  "files": {
+    "config/benchmark.json": {
+      "recorded_sha256": "d620af26c38ae6ddac19765d339542d31ce46bd284c8cb609ee84b9ee6db80d5",
+      "received_sha256": "d620af26c38ae6ddac19765d339542d31ce46bd284c8cb609ee84b9ee6db80d5",
+      "portfolio_sha256": "d620af26c38ae6ddac19765d339542d31ce46bd284c8cb609ee84b9ee6db80d5"
+    },
+    "config/er.json": {
+      "recorded_sha256": "2d3bd24ec47d12a6cfcd68df0707d58810bd558e83c84b74e45c765d52387d0e",
+      "received_sha256": "2d3bd24ec47d12a6cfcd68df0707d58810bd558e83c84b74e45c765d52387d0e",
+      "portfolio_sha256": "2d3bd24ec47d12a6cfcd68df0707d58810bd558e83c84b74e45c765d52387d0e"
+    },
+    "config/nr.json": {
+      "recorded_sha256": "ed30146fef3571e0d89c06edd2fa789c24a9ec578c4c2673e6cfc08c8abe590a",
+      "received_sha256": "ed30146fef3571e0d89c06edd2fa789c24a9ec578c4c2673e6cfc08c8abe590a",
+      "portfolio_sha256": "ed30146fef3571e0d89c06edd2fa789c24a9ec578c4c2673e6cfc08c8abe590a"
+    },
+    "results/er/seed2026_20261119_001534_30bfe9/best_model.json": {
+      "recorded_sha256": "3533172fa0985a6c2118cebc38960eadcb96728d6731e4f1e131a866b6708e2a",
+      "received_sha256": "3533172fa0985a6c2118cebc38960eadcb96728d6731e4f1e131a866b6708e2a",
+      "portfolio_sha256": "3533172fa0985a6c2118cebc38960eadcb96728d6731e4f1e131a866b6708e2a"
+    },
+    "controllers/epuck_bbr/epuck_bbr.py": {
+      "recorded_sha256": "c87a11f4e5b3e66fe4f71c48c3bf1cb43d46a316657258de28858db197619357",
+      "received_sha256": "843978ca58a7e0dd0b85b325e1e586d0294a77c39e4155653ee541dcecaf16d6",
+      "portfolio_sha256": "770ec8e539c51f0e1af307fd6f4668618c464c16e31a9f566ae601d227c9c224"
+    },
+    "controllers/epuck_bbr/subsumption.py": {
+      "recorded_sha256": "2a68fe2d23e74395fd672e8cc0fdf7bddbe6e8a7096bd27bc533e9b626993a0f",
+      "received_sha256": "9499817ef6e0b553c9ad88c31431d180ba53de4500e609489818714946000102",
+      "portfolio_sha256": "e9d1c823d0d1f11e18408c31b194b5524c9aa1347bfc55afeeeac005f75f2f07"
+    },
+    "libraries/er/network.py": {
+      "recorded_sha256": "e8ba320ca9df4961c437103239ab948d0d65495bb550b97711f185ef45901c3f",
+      "received_sha256": "7b3b9f293350bd4efc893afa97ac73292014a2c12ecea1acd3c25e833cd6d8fa",
+      "portfolio_sha256": "17f9f828a948b292c343bdd3757b06aa2dda5b94d902e602c92d1a7dd2ca25a6"
+    },
+    "nr.py": {
+      "recorded_sha256": "cd788655e03ca01a8c0647303c65415c7ad644bc369be3ffe950e892127b6a03",
+      "received_sha256": "75a1ff79134311fc94916bba09edb214a964475c74866b9d18a3812f038cebed",
+      "portfolio_sha256": "e8e335bbde5bbd1e6f6f342739c68e2a52500eac1b9cb45250d36f6590899ebd"
+    },
+    "evaluation/controller_adapter.py": {
+      "recorded_sha256": "044df193f57b2b8292906e8debc2601ed198eb32425b5b11de8690b6d5ceeed3",
+      "received_sha256": "353ed3ae1fa2db08b29407b2cff88e2b67aa84e0a822a995b6babcc7f80c0082",
+      "portfolio_sha256": "5ae61119fb835a63f2a0b857d4d7603d168b40bcb93ec2ce727e1a4063e8b3dc"
+    },
+    "controllers/epuck_benchmark/epuck_benchmark.py": {
+      "recorded_sha256": "94657d328df22e6fc166a52152e0fd44df061a4464ca7345e6acc2e24479f9ef",
+      "received_sha256": "25c609f0086bd8088d7b81eef8e0caf4c3d75cb1349f50722fda9dc64bc1cf78",
+      "portfolio_sha256": "bf719f2601b4045386f5d5f9afcce2ecb5b79b13b946af0d301b5f2007436da8"
+    },
+    "controllers/supervisor_benchmark/supervisor_benchmark.py": {
+      "recorded_sha256": "5c61573bac06c3dc49c81d686ec66b98ca4f3b66094c02ca076e587322d8a2d9",
+      "received_sha256": "694fd5093572014e57b394366e18e82bc2cad751243a4921f0a9c832b4a9553f",
+      "portfolio_sha256": "795762a37375fd343cfe13c2a2ae7053296865230f1d0a4eb000ce5748df56aa"
+    },
+    "worlds/tmaze_benchmark.wbt": {
+      "recorded_sha256": "eccda4b8a471baee4dee5fbde39bc35e889e8a0b965c47e84933ac92dec99407",
+      "received_sha256": "eccda4b8a471baee4dee5fbde39bc35e889e8a0b965c47e84933ac92dec99407",
+      "portfolio_sha256": "a0816b0199cd724cbd3f71d79a5154ba1c13161aaf88d0912356c855ad419b8d"
+    },
+    "worlds/ground.png": {
+      "recorded_sha256": "203edf678159977d9650c4405e804f5604820ac6f6b34f0a0bef9bd1c0c9feda",
+      "received_sha256": "203edf678159977d9650c4405e804f5604820ac6f6b34f0a0bef9bd1c0c9feda",
+      "portfolio_sha256": "203edf678159977d9650c4405e804f5604820ac6f6b34f0a0bef9bd1c0c9feda"
+    }
+  }
+}
